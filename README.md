@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# 🌌 Rhazelina Ayuna Putri
+#  Rhazelina Ayuna Putri
 `Full-Stack Developer` • `Fashion Designer` • `Creative Explorer`
 
 <p>
