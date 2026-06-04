@@ -1,82 +1,62 @@
-
 <div align="center">
 
-#  Rhazelina Ayuna Putri
-`Full-Stack Developer` • `Fashion Designer` • `Creative Explorer`
+# Rhazelina Ayuna Putri
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=rhazelina&label=Profile%20Views&color=ff69b4&style=flat-square" alt="Profile views counter" />
-</p>
+<img src="https://komarev.com/ghpvc/?username=rhazelina&label=Profile%20Views&color=ff69b4&style=flat-square" alt="Profile views" />
+
+<br>
+
+![Full-Stack Developer](https://img.shields.io/badge/-Full--Stack%20Developer-ff69b4?style=flat-square&labelColor=0d1117&color=ff69b4)
+![Fashion Designer](https://img.shields.io/badge/-Fashion%20Designer-f8d7da?style=flat-square&labelColor=0d1117&color=f8d7da)
+![Creative Explorer](https://img.shields.io/badge/-Creative%20Explorer-ff6b9d?style=flat-square&labelColor=0d1117&color=ff6b9d)
+
+<br>
+
+<img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExM21iNGVycDk0Y2lmenU4d21pNmpoM2FzcGpodm1kY3p3Zzd4Z2p2MSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Dtw8B1tbsg2c6aOdRy/giphy.gif" alt="Evelyn Zzz" width="50%" />
 
 </div>
 
 ---
 
-## Threading Ideas Into Reality
-Sebagai perpaduan antara dunia kode dan desain busana, saya senang menyusun arsitektur sistem sepresisi pola jahitan. Fokus saya adalah membangun aplikasi yang tidak hanya fungsional, tapi juga memiliki estetika yang berkarakter.
+<div align="center">
 
-```javascript
-const rhazelina = {
-    location: "Indonesia 🇮🇩",
-    personality: ["Creative", "Detail-oriented", "Passionate"],
-    tools: ["Linux", "Open Source", "Sketchbook"],
-    currentMood: "Building something amazing ✨"
-};
-```
+コーディングとファッションデザインの融合として、縫い目のパターンと同じくらい精密なシステムアーキテクチャを構築することに喜びを感じています。独自の美学を備えた機能的なアプリケーションの開発に注力しています。
 
-## The Tech Atelier
+</div>
+
+<br>
 
 <div align="center">
 
-### 🖌️ Frontend & Design
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=white" alt="React" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white" alt="Figma" />
-<img src="https://img.shields.io/badge/Adobe_Illustrator-FF0000?style=flat&logo=adobeillustrator&logoColor=white" alt="Illustrator" />
+**Tech & Tools**
 
-### ⚙️ Backend & Database
-<img src="https://img.shields.io/badge/Node.js-43853D?style=flat&logo=node.js&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/Express.js-404D59?style=flat&logo=express&logoColor=white" alt="Express.js" />
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-
-### 🛠️ DevTools & Fashion Tech
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux" />
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-<img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/CLO3D-FF6B9D?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMTIgMGM2LjU2NCAwIDEyIDUuNDM2IDEyIDEycy01LjQzNiAxMi0xMiAxMi0xMi01LjQzNi0xMi0xMiA1LjQzNi0xMiAxMi0xMnpNMTYgMTZjMCAyLjIxLTEuNzkgNC0gNCA0cy00LTE.OTgtNC00IDMuNzktNCw0LTQtNC0zLjc5IDQtNC40IDR6IiBmaWxsPSJjdXJyZW50Q29sb3IiLz48L3N2Zz4K&logoColor=white" alt="CLO 3D" />
+![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=61DAFB)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-0d1117?style=flat-square&logo=tailwind-css&logoColor=38BDF8)
+![Figma](https://img.shields.io/badge/Figma-0d1117?style=flat-square&logo=figma&logoColor=F24E1E)
+![Illustrator](https://img.shields.io/badge/Illustrator-0d1117?style=flat-square&logo=adobe-illustrator&logoColor=FF9A00)
+![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=node.js&logoColor=6DA55F)
+![Express](https://img.shields.io/badge/Express-0d1117?style=flat-square&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=316192)
+![Linux](https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=FCC624)
+![CLO3D](https://img.shields.io/badge/CLO3D-0d1117?style=flat-square&logoColor=white)
 
 </div>
 
 ---
 
-## Studio Statistics
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=rhazelina&show_icons=true&theme=dark&hide_border=true&title_color=ff69b4&icon_color=ff69b4&text_color=ffffff&bg_color=0d1117" alt="rhazelina's GitHub stats" />
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=rhazelina&theme=dark&hide_border=true&background=0d1117&ring=ff69b4&fire=ff69b4&currStreakLabel=ffffff" alt="rhazelina's streak" />
-</p>
-
-<p align="center">
-  <img width="70%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rhazelina&layout=compact&theme=dark&hide_border=true&title_color=ff69b4&text_color=ffffff&bg_color=0d1117" alt=" top languages" />
-</p>
-
----
-
-## Activity Journey
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rhazelina&theme=material-palenight&hide_border=true&custom_title=Contribution%20Graph&area=true&bg_color=0d1117&color=ff6b9d&line=f8d7da&point=f8f8f2" width="100%" alt="GitHub activity graph" />
-</p>
-
----
+### Studio Statistics & Activity
 
 <div align="center">
 
-### 👋 Let's Connect & Collaborate
-[![Portfolio](https://img.shields.io/badge/Portfolio-ff69b4?style=flat&logo=react&logoColor=white)](YOUR_PORTFOLIO_URL)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@domain.com)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=flat&logo=twitter&logoColor=white)](YOUR_TWITTER_URL)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rhazelina&theme=material-palenight&hide_border=true&custom_title=Contribution%20Graph&area=true&bg_color=0d1117&color=ff6b9d&line=f8d7da&point=f8f8f2" width="100%" alt="GitHub activity graph" />
+
+<br>
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=rhazelina&show_icons=true&theme=dark&hide_border=true&title_color=ff69b4&icon_color=ff69b4&text_color=ffffff&bg_color=0d1117" />
+  <img width="49%" src="https://streak-stats.demolab.com/?user=rhazelina&theme=dark&hide_border=true&background=0d1117&ring=ff69b4&fire=ff69b4&currStreakLabel=ffffff" />
+</p>
 
 </div>
-```
+
+---
