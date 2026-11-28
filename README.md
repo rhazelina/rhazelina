@@ -1,14 +1,16 @@
-<div align="center">
+<h1 align="center">Rhazelina Ayuna Putri</h1>
 
-# Rhazelina Ayuna Putri
+<p align="center">
+  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExM21iNGVycDk0Y2lmenU4d21pNmpoM2FzcGpodm1kY3p3Zzd4Z2p2MSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Dtw8B1tbsg2c6aOdRy/giphy.gif" alt="Evelyn Zzz" width="320" />
+</p>
 
-<img src="https://komarev.com/ghpvc/?username=rhazelina&label=Profile%20Views&color=ff69b4&style=flat-square" alt="Profile views" />
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=rhazelina&label=Profile%20Views&color=ff69b4&style=flat-square" alt="Profile views" />
+</p>
 
-<img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExM21iNGVycDk0Y2lmenU4d21pNmpoM2FzcGpodm1kY3p3Zzd4Z2p2MSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Dtw8B1tbsg2c6aOdRy/giphy.gif" alt="Evelyn Zzz" width="45%" />
-
-ロレム・イプサムは印刷業界のダミーテキストです。ロレム・イプサムは、何世紀にもわたって印刷業界の標準的なダミーテキストとして使われてきました。
-
-</div>
+<p align="center">
+  ロレム・イプサムは印刷業界のダミーテキストです。ロレム・イプサムは、何世紀にもわたって印刷業界の標準的なダミーテキストとして使われてきました。
+</p>
 
 ## Tech & Tools
 
