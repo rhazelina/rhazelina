@@ -1,7 +1,7 @@
 <h1 align="center">Rhazelina Ayuna Putri</h1>
 
 <p align="center">
-  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExM21iNGVycDk0Y2lmenU4d21pNmpoM2FzcGpodm1kY3p3Zzd4Z2p2MSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Dtw8B1tbsg2c6aOdRy/giphy.gif" alt="Evelyn Zzz" width="320" />
+  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExM21iNGVycDk0Y2lmenU4d21pNmpoM2FzcGpodm1kY3p3Zzd4Z2p2MSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Dtw8B1tbsg2c6aOdRy/giphy.gif" alt="Evelyn" />
 </p>
 
 <p align="center">
@@ -41,10 +41,9 @@
 
 <div align="center">
 
-<!-- graph fallback: https://ghchart.rshah.org/ff69b4/rhazelina -->
-<img width="100%" src="https://activity-graph.vercel.app/graph?username=rhazelina&theme=material-palenight&hide_border=true&custom_title=Contribution%20Graph&area=true&bg_color=0d1117&color=ff6b9d&line=f8d7da&point=f8f8f2" alt="GitHub activity graph" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rhazelina&theme=react-dark&hide_border=true&custom_title=Rhazelina's%20Contribution%20Graph&area=true&bg_color=0d1117&color=ff69b4&line=ff69b4&point=ffffff" alt="Rhazelina's contribution graph" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rhazelina&show_icons=true&hide_border=true&title_color=ff69b4&icon_color=ff69b4&text_color=ffffff&bg_color=0d1117" alt="GitHub stats" />
-<img width="49%" src="https://streak-stats.demolab.com/?user=rhazelina&theme=dark&hide_border=true&background=0d1117&ring=ff69b4&fire=ff69b4&currStreakLabel=ffffff" alt="GitHub streak" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rhazelina&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github&title_color=ff69b4&icon_color=ff69b4&text_color=ffffff&bg_color=0d1117" alt="GitHub statistics" />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=rhazelina&hide_border=true&background=0D1117&ring=FF69B4&fire=FF69B4&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=FFFFFF&sideNums=FFFFFF&currStreakNum=FFFFFF" alt="GitHub streak statistics" />
 
 </div>
